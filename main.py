@@ -22,3 +22,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    if not mon_an:
+        print("Hien chua co mon an!")
+        return
